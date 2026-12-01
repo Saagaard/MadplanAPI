@@ -20,3 +20,6 @@ How to set up the API:
 * ASPNETCORE_ENVIRONMENT - Development
 * MadplanDB__ConnectionString - mongodb://host.docker.internal:27017
 * Press 'Run'
+
+API documentation with Swagger can be found on URL:
+http://localhost:8080/swagger/index.html
