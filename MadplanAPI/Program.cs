@@ -32,8 +32,8 @@ dishesGroup.MapGet("/random", async (
     DishService service,
     bool? vegan,
     int? meals,
-    int count = 5) =>
-{
+    int count = 5) => 
+    {
     if (count < 1)
     {
         return Results.BadRequest("Count must be at least 1.");

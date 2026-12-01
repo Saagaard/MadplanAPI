@@ -13,29 +13,37 @@ public class DishService(IOptions<MadplanDbSettings> MadplanDbSettings)
     public async Task<List<Dish>> GetAsync() =>
         await _dishesCollection.Find(_ => true).ToListAsync();
 
+    // Gets all dishes
+    public async Task<Dish?> GetAsync(string id) =>
+        await _dishesCollection.Find(x => x.Id == id).FirstOrDefaultAsync();
+    
+    // Get random dishes depending on different criteria
     public async Task<List<Dish>> GetRandomAsync(bool? vegan, int? meals, int count)
     {
+        // Get all dishes
         var dishes = await GetAsync();
 
+        // New list filtered with the entered criteria (LINQ)
         var matchingDishes = dishes
             .Where(dish => vegan is null || dish.Vegan == vegan)
             .Where(dish => meals is null || dish.Meals == meals);
 
+        // Shuffles the dishes randomly, takes the amount of dishes requested, and puts it into a list and returns it
         return matchingDishes
             .OrderBy(dish => Random.Shared.Next())
             .Take(count)
             .ToList();
     }
 
-    public async Task<Dish?> GetAsync(string id) =>
-        await _dishesCollection.Find(x => x.Id == id).FirstOrDefaultAsync();
-
+    // Creates a new dish
     public async Task CreateAsync(Dish newDish) =>
         await _dishesCollection.InsertOneAsync(newDish);
 
+    // Updates an existing dish with an id
     public async Task UpdateAsync(string id, Dish updatedDish) =>
         await _dishesCollection.ReplaceOneAsync(x => x.Id == id, updatedDish);
 
+    // Removes an existing dish with an id
     public async Task RemoveAsync(string id) =>
         await _dishesCollection.DeleteOneAsync(x => x.Id == id);
 }
