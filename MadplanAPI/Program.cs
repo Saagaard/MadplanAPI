@@ -45,6 +45,7 @@ dishesGroup.MapGet("/random", async (
     {
         Id = dish.Id,
         Name = dish.Name,
+        Ingredients = dish.Ingredients,
         Meals = dish.Meals,
         Vegan = dish.Vegan,
         Recipe = dish.Recipe
