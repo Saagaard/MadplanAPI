@@ -10,10 +10,11 @@ public class DishService(IOptions<MadplanDbSettings> MadplanDbSettings)
         .GetDatabase(MadplanDbSettings.Value.DatabaseName)
         .GetCollection<Dish>(MadplanDbSettings.Value.DishCollectionName);
 
+    // Gets all dishes
     public async Task<List<Dish>> GetAsync() =>
         await _dishesCollection.Find(_ => true).ToListAsync();
 
-    // Gets all dishes
+    // Gets a specific dish with an id
     public async Task<Dish?> GetAsync(string id) =>
         await _dishesCollection.Find(x => x.Id == id).FirstOrDefaultAsync();
     
