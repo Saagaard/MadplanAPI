@@ -1,5 +1,8 @@
 ﻿namespace MadplanAPI.DTOs;
 
+/// <summary>
+/// Contains the dish data required when creating a new dish.
+/// </summary>
 public class CreateDishDto
 {
     public string Name { get; set; } = null!;

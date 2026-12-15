@@ -1,5 +1,8 @@
 ﻿namespace MadplanAPI.DTOs;
 
+/// <summary>
+/// Represents the dish data returned by the API.
+/// </summary>
 public class DishResponseDto
 {
     public string? Id { get; set; }

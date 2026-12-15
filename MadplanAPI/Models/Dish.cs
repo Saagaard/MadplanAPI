@@ -3,6 +3,9 @@ using MongoDB.Bson.Serialization.Attributes;
 
 namespace MadplanApi.Models;
 
+/// <summary>
+/// Represents a dish and is stored as a document in MongoDB.
+/// </summary>
 public class Dish
 {
     [BsonId]

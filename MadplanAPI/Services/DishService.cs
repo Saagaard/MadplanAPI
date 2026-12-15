@@ -4,6 +4,9 @@ using MongoDB.Driver;
 
 namespace MadplanApi.Services;
 
+/// <summary>
+/// Provides database operations for dishes stored in MongoDB.
+/// </summary>
 public class DishService(IOptions<MadplanDbSettings> MadplanDbSettings)
 {
     private readonly IMongoCollection<Dish> _dishesCollection = new MongoClient(MadplanDbSettings.Value.ConnectionString)

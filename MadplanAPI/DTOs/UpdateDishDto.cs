@@ -1,5 +1,8 @@
 ﻿namespace MadplanAPI.DTOs;
 
+/// <summary>
+/// Contains the dish data used when updating an existing dish.
+/// </summary>
 public class UpdateDishDto
 {
     public string Name { get; set; } = null!;
