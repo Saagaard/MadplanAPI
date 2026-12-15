@@ -1,0 +1,744 @@
+[
+  {
+    "name": "Boller i karry",
+    "ingredients": ["400g hakket grise- og kalvekød", "1 spsk hvedemel", "1 dl mælk", "1 løg", "2 spsk karry", "300g ris"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Form kødet til små kødboller. Kog dem i letsaltet vand. Lav en karrysovs med løg, mel, mælk og karry. Server med kogte ris."
+  },
+  {
+    "name": "Carbonara",
+    "ingredients": ["200g spaghetti", "140g bacon", "3 æg", "50g parmesan", "2 fed hvidløg", "sort peber"],
+    "meals": 2,
+    "vegan": false,
+    "recipe": "Kog pastaen. Steg bacon sprødt. Pisk æg med parmesan og peber. Vend pastaen med bacon og æggeblandingen."
+  },
+  {
+    "name": "Vegetarlasagne",
+    "ingredients": ["9 lasagneplader", "2 squash", "2 gulerødder", "1 løg", "400g hakkede tomater", "200g ricotta", "100g mozzarella"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Svits grøntsagerne og tilsæt tomater. Læg grøntsagssauce, ricotta og lasagneplader lagvis. Top med mozzarella og bag ved 200 grader i 30-35 minutter."
+  },
+  {
+    "name": "Kylling i karry",
+    "ingredients": ["500g kyllingebryst", "2 spsk karry", "1 løg", "2 dl kokosmælk", "1 æble", "300g basmatiris"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Skær kyllingen i tern og steg den med løg og karry. Tilsæt æble og kokosmælk. Lad retten simre i 15 minutter. Server med ris."
+  },
+  {
+    "name": "Chili sin carne",
+    "ingredients": ["2 dåser kidneybønner", "1 dåse majs", "400g hakkede tomater", "1 rød peberfrugt", "1 løg", "2 tsk spidskommen", "1 tsk paprika"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Svits løg og peberfrugt. Tilsæt krydderier, tomater, bønner og majs. Lad retten simre i 25 minutter."
+  },
+  {
+    "name": "Frikadeller med kartofler",
+    "ingredients": ["500g hakket svinekød", "1 æg", "1 løg", "3 spsk havregryn", "1 dl mælk", "800g kartofler", "200g agurk"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Rør farsen med æg, løg, havregryn og mælk. Form frikadeller og steg dem gyldne. Kog kartofler og server med agurkesalat."
+  },
+  {
+    "name": "Vegansk linsegryde",
+    "ingredients": ["250g røde linser", "1 dåse kokosmælk", "400g hakkede tomater", "2 gulerødder", "1 løg", "2 tsk karry", "500ml grøntsagsbouillon"],
+    "meals": 5,
+    "vegan": true,
+    "recipe": "Svits løg og gulerødder. Tilsæt linser, kokosmælk, tomater, bouillon og karry. Kog i cirka 25 minutter."
+  },
+  {
+    "name": "Spaghetti bolognese",
+    "ingredients": ["400g hakket oksekød", "400g spaghetti", "1 dåse hakkede tomater", "2 gulerødder", "1 løg", "2 fed hvidløg", "2 spsk tomatpuré"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Steg oksekødet med løg og hvidløg. Tilsæt gulerødder, tomater og tomatpuré. Lad saucen simre i 30 minutter og server med spaghetti."
+  },
+  {
+    "name": "Falafel med pitabrød",
+    "ingredients": ["400g kikærter", "1 løg", "2 fed hvidløg", "1 bundt persille", "1 tsk spidskommen", "4 pitabrød", "150g salat"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Blend kikærter med løg, hvidløg, persille og krydderier. Form små kugler og steg dem gyldne. Server i pitabrød med salat."
+  },
+  {
+    "name": "Laks med ovnkartofler",
+    "ingredients": ["4 laksefileter", "800g kartofler", "1 citron", "2 spsk olivenolie", "1 bundt dild", "200g grønne bønner"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Skær kartoflerne i både og bag dem med olie ved 200 grader. Bag laksen med citron og dild i cirka 15 minutter. Server med grønne bønner."
+  },
+  {
+    "name": "Vegansk kokoskarry",
+    "ingredients": ["1 blomkål", "200g kikærter", "400ml kokosmælk", "2 spsk rød karrypasta", "150g spinat", "250g jasminris"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Steg karrypastaen kort. Tilsæt blomkål, kikærter og kokosmælk. Lad det simre, indtil blomkålen er mør. Vend spinat i og server med ris."
+  },
+  {
+    "name": "Tacos med oksekød",
+    "ingredients": ["400g hakket oksekød", "8 tacoskaller", "1 pose tacokrydderi", "1 avocado", "150g tomater", "100g cheddar", "100g salat"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Steg kødet med tacokrydderi. Hak grøntsagerne og varm tacoskallerne. Fyld skallerne med kød, grøntsager, avocado og cheddar."
+  },
+  {
+    "name": "Cremet svamperisotto",
+    "ingredients": ["300g arborioris", "250g champignon", "1 løg", "1 liter grøntsagsbouillon", "75g parmesan", "2 spsk smør"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Steg svampe og løg i smør. Tilsæt ris og bouillon lidt ad gangen under omrøring. Rør parmesan i, når risene er møre."
+  },
+  {
+    "name": "Vegansk nudelwok",
+    "ingredients": ["250g æggefri nudler", "1 broccoli", "2 gulerødder", "150g sukkerærter", "3 spsk sojasauce", "1 spsk sesamolie", "1 spsk sesamfrø"],
+    "meals": 2,
+    "vegan": true,
+    "recipe": "Kog nudlerne. Skær grøntsagerne og steg dem i sesamolie. Vend nudler og sojasauce i wokken og drys med sesamfrø."
+  },
+  {
+    "name": "Shepherd's pie",
+    "ingredients": ["500g hakket lammekød", "600g kartofler", "2 gulerødder", "1 løg", "150ml oksebouillon", "50g smør", "1 dl mælk"],
+    "meals": 5,
+    "vegan": false,
+    "recipe": "Steg lammekød med løg og gulerødder. Tilsæt bouillon og lad det simre. Mos kartofler med smør og mælk. Fordel kødet i et fad, dæk med kartoffelmos og bag ved 200 grader i 25 minutter."
+  },
+  {
+    "name": "Græsk salat med falafel",
+    "ingredients": ["200g falafel", "150g agurk", "200g cherrytomater", "1 rødløg", "100g oliven", "150g feta", "1 citron"],
+    "meals": 2,
+    "vegan": false,
+    "recipe": "Tilbered falaflerne. Skær grøntsagerne i mindre stykker. Bland med oliven og feta. Server med falafler og citrondressing."
+  },
+  {
+    "name": "Klassisk mørbradgryde",
+    "ingredients": ["500g svinemørbrad", "150g bacon", "200g champignon", "2 dl fløde", "1 løg", "2 spsk tomatpuré", "300g ris"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Skær mørbraden i skiver og brun dem. Steg bacon, løg og champignon. Tilsæt fløde og tomatpuré. Kom kødet tilbage og lad det simre i 15 minutter. Server med ris."
+  },
+  {
+    "name": "Vegansk burger",
+    "ingredients": ["4 plantebaserede burgerbøffer", "4 burgerboller", "1 avocado", "1 tomat", "4 salatblade", "1 rødløg", "4 spsk vegansk mayonnaise"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Steg plantebøfferne efter anvisningen. Varm burgerbollerne og saml burgerne med avocado, tomat, salat, løg og vegansk mayonnaise."
+  },
+  {
+    "name": "Kyllingefrikadeller",
+    "ingredients": ["500g hakket kylling", "1 æg", "1 løg", "2 spsk havregryn", "1 dl mælk", "500g bulgur", "1 agurk"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Rør kyllingefarsen med æg, løg, havregryn og mælk. Form frikadeller og steg dem. Kog bulgur og server med frisk agurk."
+  },
+  {
+    "name": "Ratatouille",
+    "ingredients": ["1 aubergine", "1 squash", "2 tomater", "1 rød peberfrugt", "1 løg", "2 fed hvidløg", "2 spsk olivenolie"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Skær grøntsagerne i skiver. Fordel dem i et ovnfast fad med hvidløg og olivenolie. Bag ved 190 grader i cirka 40 minutter."
+  },
+  {
+    "name": "Bagt kartoffel med tun",
+    "ingredients": ["4 store bagekartofler", "2 dåser tun", "150g cremefraiche", "1 rødløg", "1 citron", "100g majs"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Bag kartoflerne ved 200 grader i cirka 60 minutter. Bland tun med cremefraiche, rødløg, citron og majs. Server fyldet i kartoflerne."
+  },
+  {
+    "name": "Vegansk dhal",
+    "ingredients": ["300g røde linser", "1 løg", "2 fed hvidløg", "1 spsk ingefær", "1 dåse kokosmælk", "2 tsk gurkemeje", "250g basmatiris"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Svits løg, hvidløg og ingefær. Tilsæt linser, kokosmælk og krydderier. Kog i 25 minutter og server med ris."
+  },
+  {
+    "name": "Hjemmelavet pizza",
+    "ingredients": ["400g pizzamel", "250ml vand", "25g gær", "200g pizzasauce", "150g mozzarella", "100g pepperoni", "1 tsk oregano"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Lav en pizzadej af mel, vand og gær. Lad den hæve. Rul dejen ud og fordel sauce, mozzarella og pepperoni. Bag ved 230 grader i 12-15 minutter."
+  },
+  {
+    "name": "Vegansk sweet chili tofu",
+    "ingredients": ["400g fast tofu", "3 spsk sweet chilisauce", "1 broccoli", "1 rød peberfrugt", "2 spsk sojasauce", "250g ris", "1 spsk sesamfrø"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Skær tofu i tern og steg dem sprøde. Tilsæt grøntsager, sweet chilisauce og sojasauce. Server med ris og sesamfrø."
+  },
+  {
+    "name": "Koteletter i fad",
+    "ingredients": ["4 svinekoteletter", "200g champignon", "1 dåse hakkede tomater", "2 dl fløde", "1 løg", "1 tsk paprika", "800g kartofler"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Brun koteletterne på en pande. Læg dem i et fad med løg og champignon. Hæld tomater og fløde over. Krydr med paprika og bag ved 190 grader i 35 minutter. Server med kartofler."
+  },
+  {
+    "name": "Vegansk couscoussalat",
+    "ingredients": ["250g couscous", "1 agurk", "200g cherrytomater", "1 dåse kikærter", "1 citron", "1 bundt persille", "2 spsk olivenolie"],
+    "meals": 5,
+    "vegan": true,
+    "recipe": "Tilbered couscous efter anvisningen. Skyl kikærterne og hak grøntsagerne. Bland det hele med citron, persille og olivenolie."
+  },
+  {
+    "name": "Fiskefrikadeller med remoulade",
+    "ingredients": ["500g hakket fisk", "1 æg", "2 spsk mel", "1 dl mælk", "800g kartofler", "150g remoulade", "1 citron"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Rør fisken med æg, mel og mælk. Form fiskefrikadeller og steg dem. Kog kartofler og server med remoulade og citron."
+  },
+  {
+    "name": "Vegansk burrito bowl",
+    "ingredients": ["250g ris", "1 dåse sorte bønner", "1 avocado", "100g majs", "1 rød peberfrugt", "150g salsa", "1 lime"],
+    "meals": 2,
+    "vegan": true,
+    "recipe": "Kog risene. Varm bønner og majs. Skær avocado og peberfrugt i tern. Fordel ingredienserne i skåle og top med salsa og lime."
+  },
+  {
+    "name": "Beef stroganoff",
+    "ingredients": ["500g oksekød i strimler", "200g champignon", "1 løg", "2 dl fløde", "2 spsk tomatpuré", "1 tsk paprika", "400g kartoffelmos"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Brun oksekødet. Steg løg og champignon. Tilsæt tomatpuré, paprika og fløde. Kom kødet tilbage og lad det simre, indtil det er mørt. Server med kartoffelmos."
+  },
+  {
+    "name": "Vegansk tomatsuppe",
+    "ingredients": ["800g modne tomater", "1 løg", "2 fed hvidløg", "500ml grøntsagsbouillon", "2 spsk tomatpuré", "1 tsk basilikum", "100ml havrefløde"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Svits løg og hvidløg. Tilsæt tomater, bouillon og tomatpuré. Kog i 20 minutter og blend suppen. Tilsæt havrefløde og basilikum."
+  },
+  {
+    "name": "Pulled pork burger",
+    "ingredients": ["600g nakkefilet", "4 burgerboller", "100ml barbecuesauce", "200g coleslaw", "1 løg", "1 tsk paprika"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Krydr nakkefileten og tilbered den ved lav varme i ovnen, indtil kødet er mørt. Træk kødet fra hinanden og vend med barbecuesauce. Server i burgerboller med coleslaw."
+  },
+  {
+    "name": "Vegansk spinatpasta",
+    "ingredients": ["300g pasta", "200g frisk spinat", "150ml havrefløde", "2 fed hvidløg", "50g cashewnødder", "1 spsk citronsaft"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Kog pastaen. Steg hvidløg og spinat. Tilsæt havrefløde, cashewnødder og citronsaft. Vend pastaen i saucen."
+  },
+  {
+    "name": "Kylling fajitas",
+    "ingredients": ["500g kyllingebryst", "3 peberfrugter", "2 løg", "8 tortillas", "2 tsk paprika", "1 tsk spidskommen", "150g cremefraiche"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Skær kylling og grøntsager i strimler. Steg med krydderier. Varm tortillas og server med fyld og cremefraiche."
+  },
+  {
+    "name": "Veganske linsebøffer",
+    "ingredients": ["250g grønne linser", "1 løg", "2 spsk havregryn", "1 gulerod", "1 tsk paprika", "2 spsk olie", "400g kartofler"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Kog linserne og lad dem køle lidt af. Blend dem med løg, gulerod og havregryn. Form bøffer og steg dem. Server med kogte kartofler."
+  },
+  {
+    "name": "Torsk med citron og grøntsager",
+    "ingredients": ["500g torskefilet", "1 citron", "300g broccoli", "2 gulerødder", "600g små kartofler", "2 spsk olivenolie"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Læg torsken i et ovnfast fad med citron og olie. Bag ved 180 grader i 15-20 minutter. Damp grøntsager og kartofler."
+  },
+  {
+    "name": "Vegansk enchiladas",
+    "ingredients": ["6 tortillas", "1 dåse sorte bønner", "1 dåse majs", "300g tomatsauce", "1 peberfrugt", "100g vegansk ost", "1 tsk spidskommen"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Bland bønner, majs og peberfrugt med krydderier. Fyld tortillas og rul dem sammen. Hæld tomatsauce over og top med vegansk ost. Bag ved 200 grader i 20 minutter."
+  },
+  {
+    "name": "Pasta med kødboller",
+    "ingredients": ["400g hakket oksekød", "300g spaghetti", "1 æg", "50g rasp", "400g passata", "1 løg", "1 tsk oregano"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Rør kødet med æg og rasp. Form små kødboller og brun dem. Tilsæt passata, løg og oregano. Lad det simre i 20 minutter og server med spaghetti."
+  },
+  {
+    "name": "Vegansk græskarsuppe",
+    "ingredients": ["800g hokkaidogræskar", "1 løg", "400ml kokosmælk", "500ml grøntsagsbouillon", "1 tsk ingefær", "1 spsk olivenolie", "30g græskarkerner"],
+    "meals": 5,
+    "vegan": true,
+    "recipe": "Skær græskar i tern og svits med løg. Tilsæt bouillon og ingefær. Kog indtil mørt, blend og rør kokosmælk i. Server med græskarkerner."
+  },
+  {
+    "name": "Krebinetter med stuvede ærter",
+    "ingredients": ["500g hakket svinekød", "1 æg", "100g rasp", "300g ærter", "2 dl mælk", "1 spsk mel", "700g kartofler"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Form kødet til krebinetter, vend dem i æg og rasp og steg dem. Lav en opbagt sovs med mælk og mel, og tilsæt ærterne. Server med kogte kartofler."
+  },
+  {
+    "name": "Vegansk mexicansk gryde",
+    "ingredients": ["200g quinoa", "1 dåse kidneybønner", "1 dåse majs", "400g hakkede tomater", "1 rød peberfrugt", "1 løg", "1 tsk chilipulver"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Kog quinoaen. Svits løg og peberfrugt. Tilsæt tomater, bønner, majs og chili. Lad det simre i 20 minutter og vend quinoaen i."
+  },
+  {
+    "name": "Wok med oksekød",
+    "ingredients": ["400g oksekød i strimler", "250g ægnudler", "1 broccoli", "2 gulerødder", "100g bambusskud", "3 spsk sojasauce", "1 spsk ingefær"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Kog nudlerne. Steg oksekødet hurtigt ved høj varme. Tilsæt grøntsager og ingefær. Vend nudler og sojasauce i wokken."
+  },
+  {
+    "name": "Vegansk auberginepasta",
+    "ingredients": ["300g penne", "1 aubergine", "400g passata", "2 fed hvidløg", "1 tsk oregano", "2 spsk olivenolie", "50g pinjekerner"],
+    "meals": 2,
+    "vegan": true,
+    "recipe": "Kog pastaen. Skær auberginen i tern og steg dem med hvidløg. Tilsæt passata og oregano. Lad saucen simre og server med pasta og pinjekerner."
+  },
+  {
+    "name": "Flæskesteg med brun sovs",
+    "ingredients": ["800g svinekam", "1kg kartofler", "2 dl fløde", "300ml stegesky", "2 spsk hvedemel", "1 agurk", "1 glas rødkål"],
+    "meals": 5,
+    "vegan": false,
+    "recipe": "Steg svinekammen i ovnen, indtil den er gennemstegt og sværen sprød. Lav brun sovs af stegesky, mel og fløde. Server med kartofler, rødkål og agurkesalat."
+  },
+  {
+    "name": "Vegansk bagt blomkål",
+    "ingredients": ["1 stort blomkål", "2 spsk tahin", "1 citron", "2 fed hvidløg", "1 tsk spidskommen", "200g couscous", "100g granatæblekerner"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Gnid blomkålet med krydderier og olie. Bag ved 200 grader i 35-45 minutter. Server med couscous, tahindressing og granatæblekerner."
+  },
+  {
+    "name": "Kylling med pesto og pasta",
+    "ingredients": ["400g kyllingebryst", "300g fusilli", "100g grøn pesto", "150g cherrytomater", "50g parmesan", "100g spinat"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Kog pastaen. Steg kyllingen i tern. Vend pastaen med pesto, tomater og spinat. Tilsæt kylling og parmesan."
+  },
+  {
+    "name": "Vegansk ramen",
+    "ingredients": ["200g ramen-nudler", "200g tofu", "1 liter grøntsagsbouillon", "100g champignon", "100g pak choi", "2 spsk sojasauce", "1 spsk misopasta"],
+    "meals": 2,
+    "vegan": true,
+    "recipe": "Steg tofu og champignon. Varm bouillon med miso og sojasauce. Kog nudlerne og fordel dem i skåle med grøntsager og tofu. Hæld suppen over."
+  },
+  {
+    "name": "Moussaka",
+    "ingredients": ["500g hakket oksekød", "2 auberginer", "400g hakkede tomater", "1 løg", "500ml mælk", "40g smør", "40g mel"],
+    "meals": 5,
+    "vegan": false,
+    "recipe": "Steg oksekød med løg og tomater. Skær auberginer i skiver og steg dem let. Lav en bechamelsauce af smør, mel og mælk. Læg lagvis i et fad og bag ved 190 grader i 40 minutter."
+  },
+  {
+    "name": "Vegansk jordnøddekarry",
+    "ingredients": ["200g tofu", "2 spsk peanutbutter", "400ml kokosmælk", "1 broccoli", "1 rød peberfrugt", "2 spsk sojasauce", "250g ris"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Steg tofu i tern. Tilsæt grøntsager, peanutbutter, kokosmælk og sojasauce. Lad retten simre i 15 minutter. Server med ris."
+  },
+  {
+    "name": "Pølsemix",
+    "ingredients": ["500g pommes frites", "400g grillpølser", "1 løg", "100g ketchup", "100g remoulade", "1 tsk paprika"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Tilbered pommes frites i ovnen. Skær pølserne i skiver og steg dem på en pande. Bland med pommes frites og server med løg, ketchup og remoulade."
+  },
+  {
+    "name": "Vegansk poke bowl",
+    "ingredients": ["200g sushi-ris", "200g edamamebønner", "1 avocado", "100g agurk", "1 gulerod", "150g marineret tofu", "2 spsk sojasauce"],
+    "meals": 2,
+    "vegan": true,
+    "recipe": "Kog risene og lad dem køle lidt af. Tilbered edamamebønner og tofu. Skær grøntsagerne i skiver. Anret alt i skåle og server med sojasauce."
+  },
+  {
+    "name": "Oksekødsgryde med rodfrugter",
+    "ingredients": ["500g oksekød i tern", "3 gulerødder", "2 pastinakker", "1 løg", "500ml oksebouillon", "2 spsk tomatpuré", "2 laurbærblade"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Brun oksekødet i en gryde. Tilsæt løg, rodfrugter, tomatpuré og bouillon. Kom laurbærblade i og lad retten simre i 1,5 time, indtil kødet er mørt."
+  },
+  {
+    "name": "Vegansk svampe stroganoff",
+    "ingredients": ["400g champignon", "1 løg", "200ml havrefløde", "2 spsk tomatpuré", "1 tsk paprika", "250g ris", "1 spsk olie"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Steg svampe og løg i olie. Tilsæt tomatpuré, paprika og havrefløde. Lad saucen simre i 10 minutter. Server med ris."
+  },
+  {
+    "name": "Kylling i paprikasauce",
+    "ingredients": ["450g kyllingebryst", "2 røde peberfrugter", "2 dl madlavningsfløde", "1 løg", "2 tsk paprika", "300g ris"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Skær kyllingen i tern og brun den på en pande. Tilsæt løg, peberfrugt og paprika. Hæld fløde over og lad retten simre i 15 minutter. Server med ris."
+  },
+  {
+    "name": "Vegansk pizza med grøntsager",
+    "ingredients": ["300g pizzamel", "200ml vand", "20g gær", "150g tomatsauce", "100g vegansk ost", "1 squash", "100g champignon", "1 rødløg"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Lav en pizzadej og lad den hæve. Smør tomatsauce på bunden og fordel grøntsager og vegansk ost. Bag ved 220 grader i 15 minutter."
+  },
+  {
+    "name": "Bagt laks med honning",
+    "ingredients": ["4 laksefileter", "2 spsk honning", "1 spsk sennep", "1 citron", "600g søde kartofler", "200g broccoli"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Bland honning, sennep og citronsaft. Pensl laksen med blandingen. Bag ved 190 grader i cirka 15-20 minutter. Server med bagte søde kartofler og broccoli."
+  },
+  {
+    "name": "Vegansk kikærteburger",
+    "ingredients": ["2 dåser kikærter", "1 løg", "50g havregryn", "1 tsk spidskommen", "4 burgerboller", "1 tomat", "100g salat"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Mos kikærterne og bland med hakket løg, havregryn og krydderier. Form bøffer og steg dem på begge sider. Server i burgerboller med tomat og salat."
+  },
+  {
+    "name": "Millionbøf med kartoffelmos",
+    "ingredients": ["500g hakket oksekød", "1 løg", "2 spsk hvedemel", "500ml oksebouillon", "1 spsk Worcestershiresauce", "900g kartofler", "50g smør"],
+    "meals": 5,
+    "vegan": false,
+    "recipe": "Brun kødet med løg. Tilsæt mel, bouillon og Worcestershiresauce. Lad saucen simre i 20 minutter. Kog kartofler og lav en cremet kartoffelmos med smør."
+  },
+  {
+    "name": "Vegansk falafelbowl med quinoa",
+    "ingredients": ["200g quinoa", "250g falafler", "1 agurk", "150g cherrytomater", "100g hummus", "1 citron", "50g rucola"],
+    "meals": 2,
+    "vegan": true,
+    "recipe": "Kog quinoaen efter anvisningen. Tilbered falaflerne og skær grøntsagerne i mindre stykker. Fordel ingredienserne i skåle og server med hummus og citronsaft."
+  },
+  {
+    "name": "Pasta med rejer og hvidløg",
+    "ingredients": ["300g linguine", "250g rejer", "3 fed hvidløg", "1 citron", "100ml fløde", "50g parmesan", "1 bundt persille"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Kog pastaen. Steg hvidløg kort og tilsæt rejer og fløde. Vend pastaen i saucen med citronsaft og persille. Server med parmesan."
+  },
+  {
+    "name": "Vegansk auberginegryde",
+    "ingredients": ["2 auberginer", "1 dåse kikærter", "400g hakkede tomater", "1 løg", "2 fed hvidløg", "1 tsk kanel", "250g bulgur"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Skær auberginerne i tern og steg dem med løg og hvidløg. Tilsæt kikærter, tomater og kanel. Lad retten simre i 25 minutter. Server med bulgur."
+  },
+  {
+    "name": "Dansk biksemad",
+    "ingredients": ["500g kogte kartofler", "300g oksekødsrester", "2 løg", "4 æg", "100g rødbeder", "2 spsk olie"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Skær kartofler, kød og løg i tern. Steg ingredienserne på en stor pande, indtil kartoflerne er gyldne. Steg spejlæg og server ovenpå med rødbeder."
+  },
+  {
+    "name": "Vegansk ratatouillepasta",
+    "ingredients": ["350g spaghetti", "1 squash", "1 aubergine", "1 rød peberfrugt", "400g passata", "2 fed hvidløg", "1 tsk timian"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Kog spaghetti. Skær grøntsagerne i tern og steg dem med hvidløg. Tilsæt passata og timian. Lad saucen simre i 20 minutter og vend pastaen i."
+  },
+  {
+    "name": "Hakkebøf med bløde løg",
+    "ingredients": ["500g hakket oksekød", "3 løg", "800g kartofler", "2 dl mælk", "40g smør", "300ml oksebouillon", "1 spsk mel"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Form kødet til bøffer og steg dem på en pande. Skær løgene i ringe og steg dem langsomt, indtil de er bløde. Lav brun sovs af bouillon og mel. Server med kartofler."
+  },
+  {
+    "name": "Vegansk blomkålstikka",
+    "ingredients": ["1 blomkål", "200ml kokosmælk", "400g hakkede tomater", "2 spsk tikka masala-pasta", "1 løg", "200g spinat", "250g basmatiris"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Svits løg og tikka masala-pasta. Tilsæt blomkål, tomater og kokosmælk. Lad retten simre, indtil blomkålen er mør. Vend spinat i og server med ris."
+  },
+  {
+    "name": "Cremet pasta med skinke",
+    "ingredients": ["300g penne", "200g skinke i tern", "150g ærter", "200ml madlavningsfløde", "1 løg", "50g revet ost"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Kog pastaen. Steg løg og skinke på en pande. Tilsæt fløde og ærter. Vend pastaen i saucen og top med revet ost."
+  },
+  {
+    "name": "Vegansk grønærtesuppe",
+    "ingredients": ["500g frosne ærter", "1 porre", "1 kartoffel", "750ml grøntsagsbouillon", "100ml havrefløde", "1 spsk citronsaft", "frisk mynte"],
+    "meals": 5,
+    "vegan": true,
+    "recipe": "Skær porre og kartoffel i mindre stykker. Kog dem i bouillon i 15 minutter. Tilsæt ærter og kog yderligere 5 minutter. Blend suppen og tilsæt havrefløde, citron og mynte."
+  },
+  {
+    "name": "Kinesisk appelsinkylling",
+    "ingredients": ["500g kyllingelårfilet", "2 appelsiner", "3 spsk sojasauce", "1 spsk honning", "1 spsk majsstivelse", "2 fed hvidløg", "300g ris"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Skær kyllingen i mundrette stykker og steg dem. Bland appelsinsaft, sojasauce, honning og majsstivelse. Hæld saucen over kyllingen og lad den tykne. Server med ris."
+  },
+  {
+    "name": "Vegansk fyldte peberfrugter",
+    "ingredients": ["4 store peberfrugter", "150g ris", "1 dåse sorte bønner", "100g majs", "200g tomatsauce", "1 tsk paprika", "1 løg"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Kog risene og bland dem med bønner, majs, tomatsauce og krydderier. Fyld de halverede peberfrugter og bag dem ved 190 grader i 30 minutter."
+  },
+  {
+    "name": "Ovnbagt kylling med citron",
+    "ingredients": ["4 kyllingelår", "700g små kartofler", "1 citron", "4 fed hvidløg", "2 spsk olivenolie", "1 tsk rosmarin", "200g gulerødder"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Læg kylling, kartofler og gulerødder i et fad. Tilsæt citron, hvidløg, olie og rosmarin. Bag ved 200 grader i cirka 40-45 minutter, indtil kyllingen er gennemstegt."
+  },
+  {
+    "name": "Vegansk bulgursalat med granatæble",
+    "ingredients": ["250g bulgur", "1 granatæble", "100g babyspinat", "1 agurk", "50g valnødder", "1 citron", "3 spsk olivenolie"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Tilbered bulgur og lad den køle af. Bland med spinat, agurk, granatæblekerner og valnødder. Vend med citronsaft og olivenolie."
+  },
+  {
+    "name": "Medister med stuvet hvidkål",
+    "ingredients": ["500g medisterpølse", "700g hvidkål", "30g smør", "2 spsk mel", "300ml mælk", "700g kartofler", "revet muskatnød"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Kog medisteren forsigtigt og steg den derefter gylden. Snit hvidkålen og kog den mør. Lav en opbagt sovs med smør, mel og mælk. Vend kålen i sovsen og server med kartofler."
+  },
+  {
+    "name": "Vegansk mexicansk sweet potato",
+    "ingredients": ["3 søde kartofler", "1 dåse kidneybønner", "100g majs", "1 avocado", "150g salsa", "1 lime", "1 tsk chilipulver"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Bag de søde kartofler ved 200 grader i cirka 40 minutter. Varm kidneybønner og majs med chilipulver. Flæk kartoflerne og fyld dem med bønner, salsa og avocado."
+  },
+  {
+    "name": "Karrysuppe med kylling",
+    "ingredients": ["300g kyllingebryst", "2 gulerødder", "1 porre", "1 løg", "1 liter hønsebouillon", "2 spsk karry", "150ml fløde", "100g nudler"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Svits løg og karry i en gryde. Tilsæt bouillon, gulerødder og porre. Skær kyllingen i små stykker og kog den med i suppen, indtil den er gennemtilberedt. Tilsæt fløde og nudler."
+  },
+  {
+    "name": "Vegansk svampeburger",
+    "ingredients": ["4 store portobellosvampe", "4 burgerboller", "1 avocado", "1 tomat", "100g salat", "2 spsk vegansk mayonnaise", "1 spsk balsamico"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Pensl svampene med balsamico og steg dem på begge sider. Varm burgerbollerne og saml burgerne med avocado, tomat, salat og vegansk mayonnaise."
+  },
+  {
+    "name": "Pasta med laks og spinat",
+    "ingredients": ["300g tagliatelle", "250g fersk laks", "150g spinat", "200ml fløde", "1 citron", "1 løg", "50g parmesan"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Kog pastaen. Steg laksen i mindre stykker sammen med løg. Tilsæt spinat og fløde. Vend pastaen i saucen med citronsaft og parmesan."
+  },
+  {
+    "name": "Vegansk middelhavsgryde",
+    "ingredients": ["1 dåse hvide bønner", "1 squash", "1 rød peberfrugt", "400g tomater", "100g sorte oliven", "1 tsk oregano", "200g perlebyg"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Kog perlebyg efter anvisningen. Svits squash og peberfrugt. Tilsæt tomater, bønner, oliven og oregano. Lad retten simre i 20 minutter og server med perlebyg."
+  },
+  {
+    "name": "Svenske kødboller med flødesovs",
+    "ingredients": ["500g hakket oksekød", "1 æg", "50g rasp", "1 løg", "200ml fløde", "300ml oksebouillon", "800g kartofler", "100g tyttebærsyltetøj"],
+    "meals": 5,
+    "vegan": false,
+    "recipe": "Rør kød med æg, rasp og løg. Form små kødboller og steg dem gyldne. Lav en sauce af fløde og bouillon. Server med kartofler og tyttebær."
+  },
+  {
+    "name": "Vegansk pastasalat med pesto",
+    "ingredients": ["300g pastaskruer", "100g vegansk pesto", "150g cherrytomater", "100g artiskokhjerter", "1 agurk", "50g pinjekerner", "50g rucola"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Kog pastaen og afkøl den. Skær grøntsagerne i mindre stykker. Bland pastaen med pesto og grøntsager. Top med rucola og ristede pinjekerner."
+  },
+  {
+    "name": "Ovnbagt torsk med tomat",
+    "ingredients": ["600g torsk", "250g cherrytomater", "1 fennikel", "2 fed hvidløg", "1 citron", "2 spsk olivenolie", "500g kartofler"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Læg torsk, tomater og skåret fennikel i et fad. Tilsæt hvidløg, citron og olie. Bag ved 190 grader i cirka 18 minutter. Server med kogte kartofler."
+  },
+  {
+    "name": "Vegansk sushi bowl",
+    "ingredients": ["250g sushiris", "150g edamame", "1 mango", "1 avocado", "100g agurk", "2 spsk riseddike", "2 spsk sojasauce", "1 ark nori"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Kog risene og bland dem med riseddike. Skær mango, avocado og agurk i tern. Fordel ris og grøntsager i skåle. Top med edamame, nori og sojasauce."
+  },
+  {
+    "name": "Græsk kylling med tzatziki",
+    "ingredients": ["500g kyllingebryst", "2 spsk olivenolie", "1 citron", "2 tsk oregano", "300g græsk yoghurt", "1 agurk", "4 pitabrød"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Mariner kyllingen med citron, olie og oregano. Steg den helt færdig. Riv agurken og bland den med yoghurt til tzatziki. Server med pitabrød."
+  },
+  {
+    "name": "Vegansk kartoffelgratin",
+    "ingredients": ["1kg kartofler", "300ml havrefløde", "2 fed hvidløg", "100g vegansk ost", "1 tsk timian", "1 løg"],
+    "meals": 5,
+    "vegan": true,
+    "recipe": "Skær kartoflerne i tynde skiver. Læg dem lagvis med løg og hvidløg i et fad. Hæld havrefløde over og top med vegansk ost og timian. Bag ved 190 grader i cirka 50 minutter."
+  },
+  {
+    "name": "Stegte ris med æg",
+    "ingredients": ["400g kogte ris", "3 æg", "100g ærter", "2 gulerødder", "3 spsk sojasauce", "2 forårsløg", "1 spsk sesamolie"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Varm sesamolie i en wok. Steg gulerødder og ærter. Tilsæt ris og sojasauce. Skub risene til siden, steg æggene og bland det hele sammen. Top med forårsløg."
+  },
+  {
+    "name": "Vegansk tomatrisotto",
+    "ingredients": ["300g arborioris", "400g passata", "1 løg", "750ml grøntsagsbouillon", "100g soltørrede tomater", "2 spsk olivenolie", "frisk basilikum"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Svits løg i olie og tilsæt ris. Hæld bouillon i lidt ad gangen under omrøring. Tilsæt passata og soltørrede tomater. Kog, indtil risene er cremede og møre. Top med basilikum."
+  },
+  {
+    "name": "Krydret oksekødswrap",
+    "ingredients": ["400g hakket oksekød", "6 tortillas", "1 avocado", "150g rødkål", "100g majs", "2 spsk salsa", "1 tsk spidskommen"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Steg oksekødet med spidskommen. Snit rødkålen og skær avocadoen i skiver. Varm tortillas og fyld dem med kød, grøntsager, majs og salsa."
+  },
+  {
+    "name": "Vegansk linseburger",
+    "ingredients": ["250g kogte brune linser", "1 rødbede", "50g havregryn", "1 løg", "1 tsk røget paprika", "4 burgerboller", "100g salat"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Riv rødbeden og bland med linser, havregryn, løg og paprika. Form bøffer og steg dem gyldne. Server i burgerboller med salat."
+  },
+  {
+    "name": "Kalkunfrikadeller med bulgur",
+    "ingredients": ["500g hakket kalkun", "1 æg", "1 løg", "2 spsk rasp", "250g bulgur", "150g yoghurt", "1 citron"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Rør kalkunkød med æg, løg og rasp. Form frikadeller og steg dem, til de er gennemstegte. Kog bulgur og server med yoghurt rørt med citron."
+  },
+  {
+    "name": "Vegansk pad thai",
+    "ingredients": ["250g risnudler", "200g tofu", "100g bønnespirer", "2 gulerødder", "2 spsk sojasauce", "1 lime", "50g peanuts", "1 spsk tamarindpasta"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Udblød risnudlerne efter anvisningen. Steg tofu og grøntsager. Tilsæt nudler, sojasauce og tamarindpasta. Vend det hele sammen og server med lime og peanuts."
+  },
+  {
+    "name": "Bagt pasta med skinke og ost",
+    "ingredients": ["350g makaroni", "200g skinke", "300ml mælk", "30g smør", "30g hvedemel", "150g cheddar", "100g broccoli"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Kog makaroni og broccoli. Lav en ostesauce af smør, mel, mælk og cheddar. Bland med pasta, broccoli og skinke. Bag ved 200 grader i 20 minutter."
+  },
+  {
+    "name": "Vegansk marokkansk tagine",
+    "ingredients": ["200g kikærter", "2 gulerødder", "1 squash", "100g tørrede abrikoser", "400g hakkede tomater", "1 tsk kanel", "1 tsk spidskommen", "250g couscous"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Skær grøntsagerne i tern og kom dem i en gryde med kikærter, tomater og krydderier. Tilsæt abrikoser og lad retten simre i 30 minutter. Server med couscous."
+  },
+  {
+    "name": "Klassisk pariserbøf",
+    "ingredients": ["400g hakket oksekød", "4 skiver rugbrød", "4 æggeblommer", "2 rødløg", "100g kapers", "100g rødbeder", "100g peberrod"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Form kødet til fire bøffer og steg dem. Rist rugbrødet og læg bøfferne ovenpå. Server med æggeblomme, hakket rødløg, kapers, rødbeder og peberrod."
+  },
+  {
+    "name": "Vegansk gulerodssuppe med ingefær",
+    "ingredients": ["700g gulerødder", "1 løg", "30g frisk ingefær", "750ml grøntsagsbouillon", "200ml kokosmælk", "1 appelsin", "1 spsk olie"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Svits løg og ingefær i olie. Tilsæt gulerødder og bouillon. Kog, indtil gulerødderne er møre. Blend suppen og tilsæt kokosmælk og appelsinsaft."
+  },
+  {
+    "name": "Kylling med soltørrede tomater",
+    "ingredients": ["450g kyllingebryst", "100g soltørrede tomater", "200ml fløde", "1 løg", "2 fed hvidløg", "300g tagliatelle", "50g parmesan"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Brun kyllingen på en pande. Tilsæt løg, hvidløg og soltørrede tomater. Hæld fløde over og lad retten simre, indtil kyllingen er gennemstegt. Server med tagliatelle og parmesan."
+  },
+  {
+    "name": "Vegansk fyldt butternut squash",
+    "ingredients": ["2 butternut squash", "150g quinoa", "100g spinat", "1 dåse sorte bønner", "50g græskarkerner", "1 tsk paprika", "1 spsk olivenolie"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Halver squashene og fjern kernerne. Bag dem ved 200 grader i 35 minutter. Kog quinoa og bland med spinat, bønner og paprika. Fyld squashene og bag yderligere 10 minutter. Top med græskarkerner."
+  },
+  {
+    "name": "Rød karry med svinekød",
+    "ingredients": ["400g svinekød i strimler", "2 spsk rød karrypasta", "400ml kokosmælk", "1 rød peberfrugt", "150g bambusskud", "250g jasminris", "1 lime"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Brun svinekødet i en gryde. Tilsæt karrypasta og kokosmælk. Kom peberfrugt og bambusskud i. Lad retten simre, indtil kødet er gennemstegt. Server med ris og lime."
+  },
+  {
+    "name": "Vegansk chili med søde kartofler",
+    "ingredients": ["400g søde kartofler", "1 dåse sorte bønner", "1 dåse kidneybønner", "400g hakkede tomater", "1 løg", "1 tsk chilipulver", "1 tsk spidskommen"],
+    "meals": 5,
+    "vegan": true,
+    "recipe": "Skær søde kartofler i tern. Svits løg og krydderier. Tilsæt kartofler, bønner og tomater. Lad retten simre i cirka 30 minutter, indtil kartoflerne er møre."
+  },
+  {
+    "name": "Fisketacos med kålsalat",
+    "ingredients": ["500g torskefilet", "8 små tortillas", "150g spidskål", "1 lime", "100g cremefraiche", "1 avocado", "1 tsk paprika"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Skær torsken i mindre stykker og krydr med paprika. Steg fisken på en pande. Snit kålen og bland med limesaft. Server fisken i tortillas med kålsalat, avocado og cremefraiche."
+  },
+  {
+    "name": "Vegansk svampe-wellington",
+    "ingredients": ["400g champignon", "1 rulle vegansk butterdej", "150g spinat", "1 løg", "50g valnødder", "2 fed hvidløg", "1 spsk dijonsennep"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Hak svampe, løg og valnødder fint. Steg med hvidløg og spinat, indtil fyldet er tørt. Fordel sennep og fyld på butterdejen. Luk dejen og bag ved 200 grader i cirka 30 minutter."
+  },
+  {
+    "name": "Kylling cordon bleu",
+    "ingredients": ["4 kyllingebryster", "4 skiver skinke", "100g emmentaler", "2 æg", "100g rasp", "500g kartofler", "200g grønne bønner"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Fyld kyllingebrysterne med skinke og ost. Luk dem forsigtigt og vend i æg og rasp. Bag ved 190 grader, indtil kyllingen er gennemstegt. Server med kartofler og grønne bønner."
+  },
+  {
+    "name": "Vegansk risnudelsalat med peanutdressing",
+    "ingredients": ["250g risnudler", "150g rødkål", "1 gulerod", "100g edamame", "2 spsk peanutbutter", "1 lime", "2 spsk sojasauce", "1 spsk ahornsirup"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Tilbered risnudlerne og skyl dem kolde. Snit grøntsagerne og kog edamame. Rør peanutbutter med lime, sojasauce og ahornsirup. Bland det hele og server med dressingen."
+  },
+  {
+    "name": "Bøf stroganoff med pasta",
+    "ingredients": ["450g oksekød i strimler", "200g champignon", "1 løg", "200ml cremefraiche", "2 spsk tomatpuré", "1 tsk paprika", "300g ægnudler"],
+    "meals": 3,
+    "vegan": false,
+    "recipe": "Brun oksekødet hurtigt på en varm pande. Tilsæt løg og champignon. Rør tomatpuré og paprika i. Vend cremefraiche i og lad saucen simre kort. Server med kogte ægnudler."
+  },
+  {
+    "name": "Vegansk spinat- og kikærtewrap",
+    "ingredients": ["6 fuldkornstortillas", "200g kikærter", "100g frisk spinat", "1 avocado", "100g hummus", "1 rødløg", "1 citron"],
+    "meals": 3,
+    "vegan": true,
+    "recipe": "Skyl kikærterne og mos dem let med citronsaft. Smør hummus på tortillas. Fordel spinat, avocado, rødløg og kikærter. Rul wrapsene sammen og server."
+  },
+  {
+    "name": "Gratineret blomkål med skinke",
+    "ingredients": ["1 blomkål", "200g kogt skinke", "300ml mælk", "30g smør", "30g mel", "100g revet ost", "1 tsk muskatnød"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Del blomkålen i buketter og kog dem let møre. Lav en bechamelsauce af smør, mel og mælk. Fordel blomkål og skinke i et fad, hæld saucen over og top med ost. Bag ved 200 grader i 20 minutter."
+  },
+  {
+    "name": "Vegansk indisk kikærtecurry",
+    "ingredients": ["2 dåser kikærter", "400ml kokosmælk", "400g tomater", "1 løg", "3 fed hvidløg", "20g ingefær", "2 tsk garam masala", "250g ris"],
+    "meals": 5,
+    "vegan": true,
+    "recipe": "Svits løg, hvidløg og ingefær. Tilsæt garam masala, tomater, kikærter og kokosmælk. Lad retten simre i 20 minutter. Server med ris."
+  },
+  {
+    "name": "Ovnbagt svinemørbrad med æbler",
+    "ingredients": ["600g svinemørbrad", "2 æbler", "2 løg", "1 spsk dijonsennep", "2 dl fløde", "600g rodfrugter", "1 tsk timian"],
+    "meals": 4,
+    "vegan": false,
+    "recipe": "Brun mørbraden på alle sider. Læg den i et fad med æbler og løg. Bland fløde og sennep og hæld over. Tilsæt timian og bag ved 190 grader, indtil kødet er gennemstegt. Server med bagte rodfrugter."
+  },
+  {
+    "name": "Vegansk bagt falafel med tahin",
+    "ingredients": ["400g kikærter", "1 bundt koriander", "1 løg", "2 fed hvidløg", "1 tsk spidskommen", "3 spsk tahin", "1 citron", "4 fladbrød"],
+    "meals": 4,
+    "vegan": true,
+    "recipe": "Blend kikærter med koriander, løg, hvidløg og spidskommen. Form små falafler og bag dem ved 200 grader i 25 minutter. Rør tahin med citronsaft og vand til dressing. Server med fladbrød."
+  }
+]
